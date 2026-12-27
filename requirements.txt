@@ -1,0 +1,30 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Frontend
+streamlit
+
+# PDF Processing
+pymupdf
+
+# AI and Embeddings
+sentence-transformers
+chromadb
+google-genai
+
+# Database
+sqlalchemy
+
+# Data Validation and Configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# HTTP Requests
+httpx
+
+# Testing
+pytest

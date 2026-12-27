@@ -1,0 +1,26 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Vector Database
+vector_store/
+
+# Uploaded Documents
+data/
+
+# SQLite Database
+database/*.db
+
+# Testing
+.pytest_cache/
+
+# IDE
+.vscode/
